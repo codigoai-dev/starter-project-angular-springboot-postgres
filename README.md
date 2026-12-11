@@ -1,6 +1,10 @@
-# angular-springboot-postgres
+# Free Angular + Spring Boot + PostgreSQL Starter Template
 
-A skeleton for building a website or web app with an AI coding agent. It gives you and your agent a shared map of where everything goes, so a project stays organized as it grows. Nothing is prebuilt: no theme, no content, no features. Tell your agent what to build.
+A free Angular + Spring Boot + PostgreSQL starter template and boilerplate for building websites or web apps with an AI coding agent. It gives you a shared map of app wiring, core capabilities and optional features. A skeleton, not a finished product: no theme, content or optional features are included.
+
+[Free Angular + Spring Boot + PostgreSQL starter template: details and setup](https://codigoai.dev/library/stacks/angular-springboot-postgres).
+
+Related: [React + Spring Boot](https://github.com/codigoai-dev/starter-project-react-springboot-postgres) · [Angular + Spring Boot + Oracle](https://github.com/codigoai-dev/starter-project-angular-springboot-oracle) · [Angular + ASP.NET Core + SQL Server](https://github.com/codigoai-dev/starter-project-angular-dotnet-sqlserver) · [All starter projects](https://codigoai.dev/library/stacks).
 
 It keeps code in the right place. It doesn't check that the code works or is secure, so review what gets built.
 
